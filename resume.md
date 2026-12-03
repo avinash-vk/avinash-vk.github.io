@@ -11,14 +11,20 @@ Bengaluru, India · [LinkedIn](https://linkedin.com/in/avinash-vk) · [GitHub](h
 
 *August 2020 - Present · Vancouver, BC*
 
-I've built and led engineering at Pilot since August 2020, from the first prototypes to production: **50,000+ travellers**, **70,000 trips planned**, **US$1.5M in gross bookings** and about **2.5M Google travel queries a day**. Pilot runs on web, Android and iOS. I own the architecture, technical standards and system design, and still ship across the full stack.
+I've built and led engineering at Pilot since August 2020, from the first prototypes to production on web, Android and iOS. I own the architecture, technical standards and system design, and still ship across the full stack.
 
-- Product · A **multiplayer, collaborative trip planner** where groups edit every part of a trip from any device, online or offline, with **drag and drop planning** and **interactive map tools** on web and mobile
-- Hotel bookings · A **multi-supplier booking engine, built from scratch**, and everything around it: **payments**, the hardest part to get right, **fraud detection** and booking operations. **Pricing algorithms** keep rates competitive across suppliers. **US$1.5M in gross bookings**, almost all of it organic
-- Google travel · **Hotel price feeds** to Google's travel search since August 2025, serving about **2.5M queries a day** for around **10,000 hotels** rotated between regions. Held **excellent price accuracy**, and tuned inventory selection and **price competitiveness** to win more bids, with content curation and optimization
-- Data · Created Pilot's **data strategy** and later redefined it with the application's **state machine**, moving the core database from **Firebase Realtime Database to MongoDB**. Built the places dataset from web scraping and open data: **3M hotel properties** worldwide, **~600k points of interest** and **144k enriched** ones
-- AI · **LLM retrieval pipelines** behind an automated **email import** flow that turns booking receipts and forwarded emails into structured trips, plus **Quickstart** trip generation, automatic trip item generation and **intent detection** from analytics. **LLM evals** run in **Langfuse**
-- Platform · **Security, logging, monitoring and analytics** across multiple event channels to personalise the product
+- **50,000+ travellers**, **70,000 trips planned**, **US$1.5M gross bookings**, **~2.5M Google travel queries a day**
+- Built a **multiplayer, collaborative trip planner** with offline editing, drag and drop planning and interactive maps
+- Built a **multi-supplier hotel booking engine** from scratch: payments (the hardest part), fraud detection, operations
+- Wrote **pricing algorithms** that keep rates competitive across suppliers, with almost all bookings organic
+- Built **hotel price feeds** to Google's travel search across **~10,000 hotels**, rotated by region
+- Held **excellent price accuracy** on Google, and tuned inventory, pricing and content to **win more bids**
+- Created Pilot's **data strategy**, then redefined it around a new **application state machine**
+- Migrated the core database from **Firebase Realtime Database to MongoDB**
+- Built a places dataset from scraping and open data: **3M hotel properties**, **~600k points of interest**, **144k enriched**
+- Built **LLM retrieval pipelines** for automated **email imports** that turn booking receipts into structured trips
+- Shipped **Quickstart** trip generation, automatic trip items and **intent detection**, with **LLM evals in Langfuse**
+- Set up **security, logging and monitoring**, and analytics across multiple event channels
 
 *Remix, TypeScript, React, React Native, MongoDB, PostgreSQL, Docker, Google Cloud (Cloud Run, serverless functions), Langfuse*
 
