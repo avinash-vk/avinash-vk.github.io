@@ -5,7 +5,7 @@ description: Technical co-founder and Head of Engineering at Pilot, multiplayer 
 location: Bengaluru
 school: PES University
 url: https://avinash-vk.com/
-posthog_key:
+posthog_key: phc_t7NKrdiDv89oX56YJ7GqemcBhpMfhpbqqAebcZoSFGGM
 posthog_host: https://us.i.posthog.com
 ---
 
