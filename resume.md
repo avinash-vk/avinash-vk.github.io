@@ -3,7 +3,7 @@ title: Avinash V K
 headline: Engineering leader
 ---
 
-Bengaluru, India · [LinkedIn](https://linkedin.com/in/avinash-vk) · [GitHub](https://github.com/avinash-vk) · [Website](https://avinash-vk.github.io) · [Email](mailto:avinash2000vk@gmail.com)
+Bengaluru, India · [LinkedIn](https://linkedin.com/in/avinash-vk) · [GitHub](https://github.com/avinash-vk) · [Website](https://avinash-vk.com) · [Email](mailto:avinash2000vk@gmail.com)
 
 ## Experience
 

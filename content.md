@@ -4,7 +4,7 @@ role: Co-founder, Head of Engineering at [Pilot](https://pilotplans.com)
 description: Technical co-founder and Head of Engineering at Pilot, multiplayer consumer AI for travel.
 location: Bengaluru
 school: PES University
-url: https://avinash-vk.github.io/
+url: https://avinash-vk.com/
 ---
 
 I've built and led engineering at Pilot since August 2020, from the first prototypes through alpha and beta to production.
