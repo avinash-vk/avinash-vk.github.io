@@ -9,7 +9,7 @@ url: https://avinash-vk.github.io/
 
 I've built and led engineering at Pilot since August 2020, from the first prototypes through alpha and beta to production.
 
-Pilot is a Vancouver company building multiplayer consumer AI for travel: a free web and mobile app where groups plan, decide on and book trips together. It replaces the spreadsheets, docs, tabs and group chats people juggle today. Every trip planned in Pilot captures structured intent, the data travel AI needs and online travel agencies were never built to collect.
+Pilot is a travel tech startup based out of Vancouver, building multiplayer consumer AI for travel: a free web and mobile app where groups plan, decide on and book trips together. It replaces the spreadsheets, docs, tabs and group chats people juggle today. Every trip planned in Pilot captures structured intent, the data travel AI needs and online travel agencies were never built to collect.
 
 ## In numbers
 
