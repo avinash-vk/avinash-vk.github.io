@@ -58,7 +58,10 @@ My college thesis. Pegasus fine-tuned on XSum, with a content-level tokenization
 
 ## Skills
 
+- Leadership · Technical strategy, architecture, system design, technical standards, 0 to 1 product delivery
+- AI · LLM integration, retrieval pipelines, structured extraction, intent detection, LLM evals (Langfuse), NLP
+- Data · Data strategy, data modeling, schema and state machine design, migrations, event analytics, enrichment
 - Languages · TypeScript, JavaScript, Python, Dart, Go, Java
 - Frontend · React, React Native, Flutter, Next.js, Remix
-- Backend · Node.js, Express, Django, GraphQL, MongoDB, PostgreSQL, Google Cloud
-- Other · LLM integration, retrieval pipelines, NLP, web scraping, data analytics, Jest, Playwright
+- Backend · Node.js, Express, Django, GraphQL, MongoDB, PostgreSQL, Docker, Google Cloud Run
+- Testing · Jest, Playwright
