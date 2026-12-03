@@ -18,7 +18,7 @@ I've built and led engineering at Pilot since August 2020, from the first protot
 - Built a **multi-supplier hotel booking engine** from scratch: payments (the hardest part), fraud detection, operations
 - Wrote **pricing algorithms** that keep rates competitive across suppliers, with almost all bookings organic
 - Built **hotel price feeds** to Google's travel search across **~10,000 hotels**, rotated by region
-- Held **excellent price accuracy** on Google, and tuned inventory, pricing and content to **win more bids**
+- Held an **Excellent** price accuracy rating on Google, and tuned inventory, pricing and content to **win more bids**
 - Created Pilot's **data strategy**, then redefined it around a new **application state machine**
 - Migrated the core database from **Firebase Realtime Database to MongoDB**
 - Built a places dataset from scraping and open data: **3M hotel properties**, **~600k points of interest**, **144k enriched**
