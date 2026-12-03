@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{title}}</title>
+    <meta name="description" content="{{description}}" />
+    <meta property="og:title" content="{{title}}" />
+    <meta property="og:description" content="{{description}}" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:url" content="{{url}}" />
+    <meta property="og:image" content="{{url}}og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="{{url}}" />
+    <link rel="alternate" type="text/plain" href="llms.txt" title="Plain-text version for LLMs" />
+    <script type="application/ld+json">
+{{schema}}
+    </script>
+    <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="cursor.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <header class="reveal">
+        <h1>{{title}}</h1>
+        <p class="muted">{{role}}</p>
+      </header>
+
+      {{content}}
+
+      <footer class="reveal muted">
+        {{location}} <time id="local-time"></time>
+      </footer>
+    </main>
+
+    <script>
+      /**
+       * Writes the current Bengaluru time into the footer and refreshes it at the start of each minute.
+       *
+       * @param {HTMLTimeElement} el - Element that receives the formatted time
+       * @returns {void}
+       */
+      const startClock = (el) => {
+        const format = new Intl.DateTimeFormat("en-IN", {
+          timeZone: "Asia/Kolkata",
+          hour: "numeric",
+          minute: "2-digit",
+        });
+        /**
+         * Renders the time once, then schedules itself for the next minute boundary.
+         *
+         * @returns {void}
+         */
+        const tick = () => {
+          el.textContent = format.format(new Date()).toLowerCase();
+          setTimeout(tick, 60000 - (Date.now() % 60000));
+        };
+        tick();
+      };
+
+      startClock(document.getElementById("local-time"));
+    </script>
+  </body>
+</html>
