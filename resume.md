@@ -3,13 +3,13 @@ title: Avinash V K
 headline: Engineering leader
 ---
 
-Bengaluru, India · [avinash2000vk@gmail.com](mailto:avinash2000vk@gmail.com) · [avinash-vk.github.io](https://avinash-vk.github.io) · [linkedin.com/in/avinash-vk](https://linkedin.com/in/avinash-vk) · [github.com/avinash-vk](https://github.com/avinash-vk)
+Bengaluru, India · [LinkedIn](https://linkedin.com/in/avinash-vk) · [GitHub](https://github.com/avinash-vk) · [Website](https://avinash-vk.github.io) · [Email](mailto:avinash2000vk@gmail.com)
 
 ## Experience
 
 ### Co-founder, Head of Engineering · [Pilot](https://pilotplans.com)
 
-*August 2020 to present · Vancouver, BC*
+*August 2020 - Present · Vancouver, BC*
 
 I've built and led engineering at Pilot since August 2020, from the first prototypes through alpha and beta to production. Pilot is a Vancouver company building multiplayer consumer AI for travel: a free web and mobile app where groups plan, decide on and book trips together. More than 50,000 travellers use it on web, Android and iOS. I set the architecture, technical standards and system design, and still work across the full stack.
 
@@ -25,16 +25,15 @@ I've built and led engineering at Pilot since August 2020, from the first protot
 
 ### Freelance and own ventures
 
-*2020 to 2023*
+*2020 - 2023*
 
 In college I freelanced and tried two self-funded ideas.
 
 - Nearwork · Rated cafes and bars as places to work from, scoring sockets, internet speed, ambience and price from reviews and descriptions
 - Bountree · Product catalogues for Instagram sellers, with our own distribution and marketing and a couple of local businesses signed. Instagram Shops launched soon after with a more integrated solution
 - InApp · A voice-based recipe recommendation app in React Native, with a Django backend
-- Colonist.io · A one month stint on small tasks for the online Catan game
 
-## Publication
+## Publications
 
 [Length Controllable Literature Summarization Using Transformers](https://ieeexplore.ieee.org/document/9824584) · IEEE I2CT 2022, Pune
 
@@ -44,9 +43,9 @@ My college thesis. Pegasus fine-tuned on XSum, with a content-level tokenization
 
 BTech, Computer Science with a minor in Electronics · PES University, Bengaluru
 
-*2018 to 2022 · GPA 8.71*
+*2018 - 2022 · GPA 8.71*
 
-## Recognition
+## Awards
 
 - Pilot selected for TechCrunch Startup Battlefield 200 and named a New Ventures BC top 10 startup, 2023
 - First place in Nginx Hack for Good, a three-day sprint with AWS, for a project on unemployment

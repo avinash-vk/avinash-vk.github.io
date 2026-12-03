@@ -36,18 +36,42 @@
   margin-top: 0;
 }
 
-.resume .rows .full {
+.resume .rows {
+  display: block;
+}
+
+.resume .rows li {
+  display: block;
   padding-left: 0.9rem;
   text-indent: -0.9rem;
 }
 
-.resume .rows .full::before {
+.resume .rows li + li {
+  margin-top: 0.4rem;
+}
+
+.resume .rows li::before {
   content: "·";
   display: inline-block;
   width: 0.9rem;
   text-indent: 0;
   padding-left: 0.15rem;
   color: var(--muted);
+}
+
+.resume .rows li > span {
+  display: inline;
+}
+
+.resume .rows li > .muted {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.resume .rows li > .muted::after {
+  content: ": ";
+  white-space: pre;
+  font-weight: 400;
 }
 
 .resume em {
@@ -108,8 +132,8 @@
     margin-top: 0.8rem;
   }
 
-  .resume .rows {
-    gap: 0.2rem 1rem;
+  .resume .rows li + li {
+    margin-top: 0.15rem;
   }
 
   .resume section > p + p,
