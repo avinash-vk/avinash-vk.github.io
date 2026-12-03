@@ -35,6 +35,7 @@ I've built and led engineering at Pilot since August 2020, from the first protot
 - Nearwork · Scored cafes and bars as places to work from on sockets, internet speed, ambience and price
 - Bountree · Product catalogues for Instagram sellers, with local businesses signed before Instagram Shops
 - InApp · A voice-based recipe recommendation app in React Native, with a Django backend
+- Colonist.io · Small tasks for the online Catan game
 
 ## Publications
 

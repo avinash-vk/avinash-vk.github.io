@@ -34,7 +34,7 @@ Pilot is a travel tech startup based out of Vancouver, building multiplayer cons
 
 ## Before Pilot
 
-In college I freelanced, including a voice-based recipe app in React Native for InApp, and tried two self-funded ideas. Nearwork rated cafes and bars as places to work from, and Bountree made product catalogues for Instagram sellers. I also won Nginx's Hack for Good, a three-day sprint run with AWS.
+In college I freelanced, building a voice-based recipe app in React Native for InApp and picking up small tasks for Colonist.io, the online Catan game. I also tried two self-funded ideas. Nearwork rated cafes and bars as places to work from, and Bountree made product catalogues for Instagram sellers. And I won Nginx's Hack for Good, a three-day sprint run with AWS.
 
 ## Research
 
