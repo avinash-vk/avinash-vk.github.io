@@ -11,26 +11,23 @@ Bengaluru, India · [LinkedIn](https://linkedin.com/in/avinash-vk) · [GitHub](h
 
 *August 2020 - Present · Vancouver, BC*
 
-I've built and led engineering at Pilot since August 2020, from the first prototypes through alpha and beta to production. Pilot is a Vancouver company building multiplayer consumer AI for travel: a free web and mobile app where groups plan, decide on and book trips together. More than **50,000 travellers** use it on web, Android and iOS. I set the **architecture, technical standards and system design**, and still work across the full stack.
+I've built and led engineering at Pilot since August 2020, from the first prototypes to production: **50,000+ travellers**, **70,000 trips planned**, **US$1.5M in gross bookings** and about **2.5M Google travel queries a day**. Pilot runs on web, Android and iOS. I own the architecture, technical standards and system design, and still ship across the full stack.
 
-- Product · The **core trip planner**, drag and drop planning and **interactive map tools**, across web and mobile
-- Hotel bookings · The **booking engine, built from scratch**, and everything around it: **payments, fraud detection and booking operations**, across several suppliers. Bookings hit a **US$1.5M gross run rate** eight months after launch, almost all of it organic
-- Google travel · The integration with **Google's travel search**, live since August 2025, about **2.5M queries a day**
-- Data · Redefined Pilot's **data strategy** and the application's **state machine**, including the move of the core database from **Firebase Realtime Database to MongoDB**
-- Places · A **points of interest database** covering the whole world, from web scraping and open datasets
-- AI · **LLM retrieval** that turns booking receipts and forwarded emails into structured trips, and **automatic trip item generation**
+- Product · A **multiplayer, collaborative trip planner** where groups edit every part of a trip from any device, online or offline, with **drag and drop planning** and **interactive map tools** on web and mobile
+- Hotel bookings · A **multi-supplier booking engine, built from scratch**, and everything around it: **payments**, the hardest part to get right, **fraud detection** and booking operations. **Pricing algorithms** keep rates competitive across suppliers. **US$1.5M in gross bookings**, almost all of it organic
+- Google travel · **Hotel price feeds** to Google's travel search since August 2025, serving about **2.5M queries a day** for around **10,000 hotels** rotated between regions. Held **excellent price accuracy**, and tuned inventory selection and **price competitiveness** to win more bids, with content curation and optimization
+- Data · Created Pilot's **data strategy** and later redefined it with the application's **state machine**, moving the core database from **Firebase Realtime Database to MongoDB**. Built the places dataset from web scraping and open data: **3M hotel properties** worldwide, **~600k points of interest** and **144k enriched** ones
+- AI · **LLM retrieval pipelines** behind an automated **email import** flow that turns booking receipts and forwarded emails into structured trips, plus **Quickstart** trip generation, automatic trip item generation and **intent detection** from analytics. **LLM evals** run in **Langfuse**
 - Platform · **Security, logging, monitoring and analytics** across multiple event channels to personalise the product
 
-*Remix, TypeScript, React, React Native, MongoDB, PostgreSQL, Docker, Google Cloud (Cloud Run, serverless functions), LLM retrieval pipelines*
+*Remix, TypeScript, React, React Native, MongoDB, PostgreSQL, Docker, Google Cloud (Cloud Run, serverless functions), Langfuse*
 
 ### Freelance and own ventures
 
 *2020 - 2023*
 
-In college I freelanced and tried two self-funded ideas.
-
-- Nearwork · Rated cafes and bars as places to work from, scoring sockets, internet speed, ambience and price from reviews and descriptions
-- Bountree · Product catalogues for Instagram sellers, with our own distribution and marketing and a couple of local businesses signed. Instagram Shops launched soon after with a more integrated solution
+- Nearwork · Scored cafes and bars as places to work from on sockets, internet speed, ambience and price
+- Bountree · Product catalogues for Instagram sellers, with local businesses signed before Instagram Shops
 - InApp · A voice-based recipe recommendation app in React Native, with a Django backend
 
 ## Publications

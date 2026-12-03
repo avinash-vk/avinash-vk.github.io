@@ -14,7 +14,8 @@ Pilot is a Vancouver company building multiplayer consumer AI for travel: a free
 ## In numbers
 
 - **~2.5M** · Queries a day from Google's travel search, live since August 2025
-- **US$1.5M** · Gross bookings run rate eight months after launch, almost all of it organic
+- **US$1.5M** · Gross bookings, almost all of it organic
+- **70,000** · Trips planned
 - **50,000+** · Travellers using Pilot on web, Android and iOS
 
 ## Built at Pilot
