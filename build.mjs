@@ -10,7 +10,8 @@ const PORT = Number(process.env.PORT) || 4000;
 const ROW_SEPARATOR = " · ";
 const SHORT_LABEL_LENGTH = 8;
 const REQUIRED_FIELDS = ["title", "role", "description", "location", "url"];
-const RESUME_FIELDS = ["title", "headline"];
+const RESUME_FIELDS = ["title", "headline", "description"];
+const DEFAULT_POSTHOG_HOST = "https://us.i.posthog.com";
 const PROFILE_HOSTS = ["github.com", "linkedin.com", "x.com", "twitter.com", "scholar.google.com"];
 const GENERATED_FILES = new Set(["index.html", "resume.html", "llms.txt", "robots.txt", "sitemap.xml"]);
 const MIME_TYPES = {
@@ -165,19 +166,45 @@ const renderSection = ({ heading, tokens }, { dim = true } = {}) => {
 };
 
 /**
+ * Builds the script tag that loads PostHog on the live domain, or nothing when no project key is set.
+ *
+ * @param {Object<string, string>} meta - Front matter of content.md
+ * @param {string} [meta.posthog_key] - PostHog project API key
+ * @param {string} [meta.posthog_host] - PostHog API host, defaults to the US cloud
+ * @param {string} url - Site URL with a trailing slash
+ * @returns {string} Script tag HTML, or an empty string
+ */
+const renderAnalytics = (meta, url) => {
+  if (!meta.posthog_key) return "";
+  const attributes = {
+    "data-key": meta.posthog_key,
+    "data-host": meta.posthog_host || DEFAULT_POSTHOG_HOST,
+    "data-domain": new URL(url).hostname,
+  };
+  const data = Object.entries(attributes)
+    .map(([name, value]) => `${name}="${escapeHtml(value)}"`)
+    .join(" ");
+  return `<script src="analytics.js" ${data} defer></script>`;
+};
+
+/**
  * Renders resume.md into the resume template, with every paragraph at full strength.
  *
  * @param {string} source - Contents of resume.md
  * @param {string} template - Contents of templates/resume.html
- * @param {string} url - Site URL with a trailing slash
+ * @param {Object} site - Values shared with the home page
+ * @param {string} site.url - Site URL with a trailing slash
+ * @param {string} site.analytics - Analytics script tag, or an empty string
  * @returns {string} Resume page HTML
  * @throws {Error} When resume.md is missing a required front matter field
  */
-const renderResume = (source, template, url) => {
+const renderResume = (source, template, { url, analytics }) => {
   const { meta, body } = parseFrontMatter(source, "resume.md", RESUME_FIELDS);
   const values = {
     url: escapeHtml(url),
+    analytics,
     title: escapeHtml(meta.title),
+    description: escapeHtml(meta.description),
     headline: renderInline(meta.headline),
     content: groupSections(marked.lexer(body))
       .map((section) => renderSection(section, { dim: false }))
@@ -202,24 +229,29 @@ const build = async () => {
   const { meta, body } = parseFrontMatter(source, "content.md");
   const url = meta.url.replace(/\/?$/, "/");
   const schema = JSON.stringify(buildPersonSchema({ ...meta, url }, body), null, 2).replace(/</g, "\\u003c");
+  const analytics = renderAnalytics(meta, url);
   const values = {
     url: escapeHtml(url),
     schema,
+    analytics,
     title: escapeHtml(meta.title),
     description: escapeHtml(meta.description),
     location: escapeHtml(meta.location),
     role: renderInline(meta.role),
+    roleText: escapeHtml(stripLinks(meta.role)),
     content: groupSections(marked.lexer(body)).map(renderSection).join("\n\n"),
   };
 
   await cp(join(ROOT, "static"), OUT, { recursive: true });
   const llms = `# ${meta.title}\n\n> ${meta.description}\n\n${stripLinks(meta.role)}. Based in ${meta.location}. ${url}\n\n${body.trim()}\n`;
   const robots = `User-agent: *\nAllow: /\n\nSitemap: ${url}sitemap.xml\n`;
-  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>${url}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod></url>\n</urlset>\n`;
+  const today = new Date().toISOString().slice(0, 10);
+  const pages = [url, `${url}resume.html`].map((loc) => `  <url><loc>${loc}</loc><lastmod>${today}</lastmod></url>`);
+  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.join("\n")}\n</urlset>\n`;
 
   await Promise.all([
     writeFile(join(OUT, "index.html"), template.replace(/{{(\w+)}}/g, (_, key) => values[key] ?? "")),
-    writeFile(join(OUT, "resume.html"), renderResume(resumeSource, resumeTemplate, url)),
+    writeFile(join(OUT, "resume.html"), renderResume(resumeSource, resumeTemplate, { url, analytics })),
     writeFile(join(OUT, "llms.txt"), llms),
     writeFile(join(OUT, "robots.txt"), robots),
     writeFile(join(OUT, "sitemap.xml"), sitemap),

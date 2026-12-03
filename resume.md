@@ -1,6 +1,7 @@
 ---
 title: Avinash V K
 headline: Engineering leader
+description: Engineering leader. Co-founder and Head of Engineering at Pilot since 2020, with 50,000+ travellers, 70,000 trips planned and US$1.5M in gross bookings.
 ---
 
 Bengaluru, India · [LinkedIn](https://linkedin.com/in/avinash-vk) · [GitHub](https://github.com/avinash-vk) · [Website](https://avinash-vk.com) · [Email](mailto:avinash2000vk@gmail.com)
