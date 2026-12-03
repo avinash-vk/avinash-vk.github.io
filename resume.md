@@ -20,7 +20,7 @@ I've built and led engineering at Pilot since August 2020, from the first protot
 - Built **hotel price feeds** to Google's travel search across **~10,000 hotels**, rotated by region
 - Held an **Excellent** price accuracy rating on Google, and tuned inventory, pricing and content to **win more bids**
 - Created Pilot's **data strategy**, then redefined it around a new **application state machine**
-- Migrated the core database from **Firebase Realtime Database to MongoDB**
+- Migrated **Firebase RTDB to MongoDB**, redesigning the schema, data model and query strategy for speed and reliability
 - Built a places dataset from scraping and open data: **3M hotel properties**, **~600k points of interest**, **144k enriched**
 - Built **LLM retrieval pipelines** for automated **email imports** that turn booking receipts into structured trips
 - Shipped **Quickstart** trip generation, automatic trip items and **intent detection**, with **LLM evals in Langfuse**
